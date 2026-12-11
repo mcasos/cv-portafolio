@@ -7,7 +7,7 @@ Portafolio bilingüe de Miguel André Casós Torre, desarrollador full-stack esp
 - Caso insignia: LocalForge AI Lab, candidato local `v1.0.0-rc.1` con evidencia reproducible y repositorio público.
 - Principales: RutaFactura, ReporteEnerg y VuelaFácil Familia.
 - Complementarios: Control de Alojamiento y automatizaciones n8n.
-- Credenciales verificables: IBM Generative AI Fundamentals, capstone de datos con Python de University of Michigan y tres cursos de ciberseguridad de Google.
+- Credenciales verificables: IBM Generative AI Fundamentals, Python for Everybody de University of Michigan, Mastering Programming with MATLAB de Vanderbilt University y tres cursos de ciberseguridad de Google.
 
 ## Desarrollo local
 

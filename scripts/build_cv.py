@@ -64,7 +64,7 @@ COPY = {
         "education_h": "EDUCACIÓN",
         "education": "Ingeniería de Software — Universidad Peruana de Ciencias Aplicadas (UPC)  |  2022 — Actualidad",
         "cert_h": "CERTIFICACIONES",
-        "cert": "IBM Generative AI Fundamentals (5 cursos) · University of Michigan Python Data Capstone · Google: redes y seguridad, Linux y SQL, automatización de ciberseguridad con Python",
+        "cert": "IBM Generative AI Fundamentals (5 cursos) · Python for Everybody (University of Michigan) · Google: redes y seguridad, Linux y SQL, automatización de ciberseguridad con Python",
     },
     "en": {
         "role": "Full-stack Developer specializing in local AI, automation, and data",
@@ -111,7 +111,7 @@ COPY = {
         "education_h": "EDUCATION",
         "education": "Software Engineering — Universidad Peruana de Ciencias Aplicadas (UPC)  |  2022 — Present",
         "cert_h": "CERTIFICATIONS",
-        "cert": "IBM Generative AI Fundamentals (5 courses) · University of Michigan Python Data Capstone · Google: network security, Linux and SQL, cybersecurity automation with Python",
+        "cert": "IBM Generative AI Fundamentals (5 courses) · Python for Everybody (University of Michigan) · Google: network security, Linux and SQL, cybersecurity automation with Python",
     },
 }
 

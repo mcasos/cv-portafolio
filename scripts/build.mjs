@@ -108,7 +108,7 @@ function credentialCard(credential, lang, assetPrefix) {
   return `<article class="credential-card">
   <div class="credential-top"><span>${esc(credential.issuer)}</span><time datetime="${esc(credential.dateIso)}">${esc(pick(credential.date, lang))}</time></div>
   <h3>${esc(credential.title)}</h3><p>${esc(pick(credential.detail, lang))}</p>
-  <div class="project-links"><a class="project-link" href="${escUrl(credential.verifyUrl)}" rel="noreferrer">${esc(l.verify)} ↗</a><a class="project-link secondary" href="${escUrl(`${assetPrefix}${credential.file}`)}" target="_blank" rel="noreferrer">${esc(l.certificate)}</a></div>
+  <div class="project-links"><a class="project-link" href="${escUrl(credential.verifyUrl)}" rel="noreferrer">${esc(l.verify)} ↗</a>${credential.file ? `<a class="project-link secondary" href="${escUrl(`${assetPrefix}${credential.file}`)}" target="_blank" rel="noreferrer">${esc(credential.fileLabel ? pick(credential.fileLabel, lang) : l.certificate)}</a>` : ""}</div>
 </article>`;
 }
 
